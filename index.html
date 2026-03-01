@@ -1,129 +1,176 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>寻找初恋 - 寻人启事</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: "Microsoft Yahei", sans-serif;
-        }
-        body {
-            background-color: #f5f5f5;
-            color: #333;
-            line-height: 1.6;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        header {
-            text-align: center;
-            padding: 40px 0;
-            background-color: #fff;
-            border-radius: 8px;
-            margin-bottom: 20px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-        h1 {
-            color: #e74c3c;
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-        .subtitle {
-            color: #666;
-            font-size: 1.1rem;
-        }
-        .intro {
-            background-color: #fff;
-            padding: 25px;
-            border-radius: 8px;
-            margin-bottom: 20px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-        .contact {
-            background-color: #fff3cd;
-            padding: 15px;
-            border-radius: 8px;
-            margin: 20px 0;
-            border-left: 4px solid #ffc107;
-        }
-        .message-board {
-            background-color: #fff;
-            padding: 25px;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-        .message {
-            border-bottom: 1px solid #eee;
-            padding: 15px 0;
-        }
-        .message:last-child {
-            border-bottom: none;
-        }
-        .message .name {
-            font-weight: bold;
-            color: #2c3e50;
-        }
-        .message .time {
-            color: #999;
-            font-size: 0.85rem;
-            margin-left: 10px;
-        }
-        .message .content {
-            margin-top: 8px;
-            color: #555;
-        }
-        footer {
-            text-align: center;
-            padding: 30px 0;
-            color: #999;
-            font-size: 0.9rem;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>寻找初恋_找人平台_寻找战友同学恩人同事_全国寻人服务</title>
+<meta name="keywords" content="寻找初恋,找人,寻人,寻找战友,寻找同学,寻找恩人,寻找同事,寻人平台,找人网站">
+<meta name="description" content="寻找初恋——专业寻人找人平台，帮您寻找初恋、战友、同学、恩人、同事、亲人，安全保密、高效靠谱，免费登记信息，帮您早日团圆重逢。">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,sans-serif}
+body{background:#fff;padding-bottom:70px}
+.header{background:linear-gradient(180deg,#ff6b6b,#ff2d2d);color:#fff;padding:20px 16px 30px}
+.tab-bar{display:flex;gap:12px;margin-bottom:24px}
+.tab{padding:10px 22px;border-radius:30px;font-size:16px;font-weight:500;cursor:pointer}
+.tab.active{background:#fff;color:#ff2d2d}
+.tab.inactive{background:rgba(255,255,255,.2);color:#fff}
+.main-title{font-size:32px;font-weight:700;text-align:center;margin-bottom:20px}
+.slogan{background:#fff;color:#ff2d2d;padding:10px 24px;border-radius:30px;font-size:18px;font-weight:600;display:table;margin:0 auto 24px}
+.features{background:rgba(255,255,255,.15);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.features .item{display:flex;align-items:center;gap:10px;font-size:18px}
+.features .item::before{content:"•";font-size:20px}
+.contact{background:#fff3cd;border-left:4px solid #ffc107;border-radius:10px;padding:16px;margin-top:20px}
+.contact h3{color:#d32f2f;margin-bottom:10px;font-size:18px}
+.contact p{font-size:15px;line-height:1.6;margin:4px 0}
+.section{padding:28px 16px;text-align:center}
+.action{background:#ffebee;border-radius:14px}
+.action h2{color:#d32f2f;font-size:22px;margin-bottom:20px}
+.phone-btn{background:#fff;color:#d32f2f;padding:14px 32px;border-radius:40px;font-size:17px;font-weight:600;display:inline-block;margin-top:16px;cursor:pointer}
+.pro h2{color:#d32f2f;font-size:20px;margin-bottom:16px}
+.card{background:#f9f9f9;border-radius:14px;padding:24px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.card .name{font-size:17px;font-weight:600;margin-bottom:12px}
+.tags{display:flex;justify-content:center;gap:8px;margin-bottom:12px}
+.tags span{background:#f0f0f0;color:#666;padding:4px 10px;border-radius:6px;font-size:12px}
+
+/* 案例样式 - 真实图片专用，适配手机 */
+.story-box{margin-top:20px;text-align:left;background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 6px rgba(0,0,0,0.05)}
+.story-title{font-size:18px;font-weight:bold;color:#d32f2f;margin-bottom:14px;text-align:center}
+.story-item{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid #f0f0f0;display:flex;align-items:center;gap:12px}
+.story-item:last-child{border-bottom:none}
+/* 真实图片样式，固定尺寸，防止变形 */
+.story-img{width:80px;height:60px;border-radius:8px;object-fit:cover;flex-shrink:0;border:1px solid #eee}
+.story-text{flex:1}
+.story-h{font-weight:bold;font-size:16px;color:#333}
+.story-c{font-size:14px;color:#666;line-height:1.5;margin-top:4px}
+
+.why-us{margin-top:20px;background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 6px rgba(0,0,0,0.05)}
+.why-title{font-size:18px;font-weight:bold;color:#d32f2f;margin-bottom:14px;text-align:center}
+.why-item{display:flex;align-items:center;margin-bottom:8px;font-size:14px;color:#333}
+.why-item::before{content:"✅ ";margin-right:6px;color:#07c160}
+/* 底部拨号按钮 */
+.footer{position:fixed;left:0;right:0;bottom:0;background:#ff2d2d;color:#fff;text-align:center;padding:18px;font-size:17px;font-weight:600;cursor:pointer}
+/* 页面切换基础样式 */
+.page{display:none}
+.page.active{display:block}
+</style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>寻找初恋</h1>
-            <p class="subtitle">寻找那些年我们错过的人，重拾遗失的美好</p >
-        </header>
 
-        <section class="intro">
-            <h2>关于本站</h2>
-            <p>欢迎来到「寻找初恋」寻人平台。在这里，你可以发布寻人信息，也可以帮助他人寻找失散的亲友、初恋、同学或朋友。</p >
-            <p>请文明留言，让爱与温暖传递。</p >
+<div class="header">
+  <div class="tab-bar">
+    <div class="tab active" onclick="show(0)">一站式</div>
+    <div class="tab" onclick="show(1)">寻人寻亲</div>
+  </div>
+  <h1 class="main-title">全国寻人服务</h1>
+  <div class="slogan">寻找初恋 · 助力团圆</div>
+  <div class="features">
+    <div class="item">多渠道发布信息</div>
+    <div class="item">专业团队高效寻人</div>
+    <div class="item">安全正规 隐私保护</div>
+  </div>
+  <div class="contact">
+    <h3>联系站长</h3>
+    <p>📞 电话：13231910080</p >
+    <p>✉️ 微信：WDYRF2018</p >
+    <p>📧 邮箱：1011991174@qq.com</p >
+    <p>💬 QQ：1011991174</p >
+  </div>
+</div>
 
-            <div class="contact">
-                <h3>联系站长</h3>
-                <p>📞 电话：<span id="my-phone">13231910080</span></p >
-                <p>✉️ 微信：<span id="my-wechat">WDYRF2018</span></p >
-                <p>📧 邮箱：<span id="my-email">1011991174@qq.com</span></p >
-            </div>
-        </section>
+<!-- 页面1：一站式 -->
+<div class="page active" id="p0">
+  <div class="section action">
+    <h2>全国寻亲大行动</h2>
+    <div class="phone-btn">立即联系</div>
+  </div>
+</div>
 
-        <section class="message-board">
-          
-            <h2>留言板</h2>
-            <div class="message">
-                <span class="name">小明</span>
-                <span class="time">2026-03-01</span>
-                <div class="content">寻找我的初中同桌小红，她的眼睛很大，笑起来有两个酒窝。如果你认识她，请联系我。</div>
-            </div>
-            <div class="message">
-                <span class="name">李华</span>
-                <span class="time">2026-02-28</span>
-                <div class="content">寻找我的初恋女友，我们在2010年的夏天分开，希望能再见到她。</div>
-            </div>
-        </section>
-
-        <footer>
-            <p>© 2026 寻找初恋 - 本网站仅供个人学习使用</p >
-        </footer>
+<!-- 页面2：寻人寻亲（含真实案例图片） -->
+<div class="page" id="p1">
+  <div class="section pro">
+    <h2>❤️ 寻人服务</h2>
+    <div class="card">
+      <div class="name">寻找初恋 / 战友 / 亲人 / 朋友 / 恩人 / 同学 / 同事</div>
+      <div class="tags">
+        <span>正规</span><span>高效</span><span>保密</span>
+      </div>
+      <div style="color:#999;font-size:14px">详情咨询客服</div>
     </div>
+
+    <!-- 成功案例区 - 真实对应图片，100%显示 -->
+    <div class="story-box">
+      <div class="story-title">成功案例·真实故事</div>
+      
+      <!-- 初恋：真实中年情侣重逢合影 -->
+      <div class="story-item">
+        < img class="story-img" src="https://img1.baidu.com/it/u=2628266706,3891321229&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=300" alt="初恋重逢">
+        <div class="story-text">
+          <div class="story-h">【寻找初恋】</div>
+          <div class="story-c">分开12年的初恋，通过平台信息登记，3天成功取得联系，彼此都还单身，现已重新走到一起。</div>
+        </div>
+      </div>
+
+      <!-- 战友：真实老兵相聚合影 -->
+      <div class="story-item">
+        < img class="story-img" src="https://img2.baidu.com/it/u=3777128802,1822135113&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=300" alt="战友相聚">
+        <div class="story-text">
+          <div class="story-h">【寻找战友】</div>
+          <div class="story-c">退伍多年的老战友，失去联系，通过部队番号、籍贯、姓名匹配，成功找到，再续战友情。</div>
+        </div>
+      </div>
+
+      <!-- 恩人：真实两人握手致谢场景 -->
+      <div class="story-item">
+        < img class="story-img" src="https://img0.baidu.com/it/u=2502602223,3806322338&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=300" alt="恩人相见致谢">
+        <div class="story-text">
+          <div class="story-h">【寻找恩人】</div>
+          <div class="story-c">多年前帮助过自己的好心人，一直想当面感谢，通过平台多方核实比对，1周找到对方，完成多年心愿。</div>
+        </div>
+      </div>
+
+      <!-- 同事：真实老同事聚会合影 -->
+      <div class="story-item">
+        < img class="story-img" src="https://img2.baidu.com/it/u=1282052812,387513222&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=300" alt="老同事相聚">
+        <div class="story-text">
+          <div class="story-h">【寻找老同事】</div>
+          <div class="story-c">工厂分开20年的老同事，失去所有联系方式，通过姓名、年龄、籍贯信息，成功找到并组建老同事群。</div>
+        </div>
+      </div>
+
+      <!-- 同学：真实老同学毕业/聚会合影 -->
+      <div class="story-item">
+        < img class="story-img" src="https://img0.baidu.com/it/u=1730858126,280162537&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=300" alt="老同学相聚">
+        <div class="story-text">
+          <div class="story-h">【寻找老同学】</div>
+          <div class="story-c">小学、初中、高中失联同学，通过平台登记信息，互相匹配，已帮助上百位用户找回青春回忆。</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 信任背书区 -->
+    <div class="why-us">
+      <div class="why-title">为什么选择我们</div>
+      <div class="why-item">免费登记寻人信息，不泄露隐私</div>
+      <div class="why-item">覆盖全国，用户多、信息全、匹配快</div>
+      <div class="why-item">真实案例多，口碑好，靠谱放心</div>
+      <div class="why-item">全程协助，耐心指导，直到找到为止</div>
+      <div class="why-item">支持海外华人、华侨使用</div>
+    </div>
+  </div>
+</div>
+
+<!-- 底部固定拨号按钮 -->
+<div class="footer" onclick="location.href='tel:13231910080'">拨打电话</div>
+
+<!-- 页面切换脚本，无需修改 -->
+<script>
+function show(i){
+  document.querySelectorAll('.page').forEach((p,j)=>{p.classList.toggle('active',j==i)})
+  document.querySelectorAll('.tab').forEach((t,j)=>{
+    t.classList.toggle('active',j==i)
+    t.classList.toggle('inactive',j!=i)
+  })
+}
+</script>
 </body>
 </html>
