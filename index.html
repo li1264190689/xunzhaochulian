@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-    <title>寻找故人-重逢初恋同学战友同事恩人</title>
-    <meta name="keywords" content="寻找故人,重逢初恋,寻找同学,寻找战友,寻找恩人,寻找老同事">
-    <meta name="description" content="分享寻找故人的经验与故事，助力重逢初恋、同学、战友、同事、恩人，个人经验交流分享站点。">
+    <title>寻人经验交流展示-公益平台</title>
+    <meta name="keywords" content="寻人,找故人,初恋,战友,同学,寻人技巧">
+    <meta name="description" content="个人非盈利寻人经验展示站点，提供寻人方法交流，助力重逢旧识。">
     <style>
         *{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft Yahei",sans-serif;}
         body{background:#fff9f9;padding-bottom:120px;color:#333;}
         .top-tip{background:#e53935;color:#fff;text-align:center;padding:8px 0;font-size:14px;font-weight:500;}
         .header{background:linear-gradient(135deg,#e53935,#c62828);color:#fff;padding:30px 16px;}
-        .tab-bar{display:flex;gap:12px;margin-bottom:20px;}
+        .tab-bar{display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap;}
         .tab{padding:10px 24px;border-radius:30px;font-size:16px;font-weight:500;cursor:pointer;background:rgba(255,255,255,0.15);color:#fff;transition:all 0.3s;user-select:none;}
         .tab.active{background:#fff;color:#e53935;}
         .tab:hover{background:rgba(255,255,255,0.25);}
@@ -22,7 +22,8 @@
         .contact-card{background:#ffebee;border-left:4px solid #e53935;border-radius:10px;padding:18px;margin:16px 0;}
         .contact-card h3{color:#c62828;font-size:18px;margin-bottom:12px;}
         .contact-card p{font-size:15px;line-height:1.6;margin:6px 0;display:flex;align-items:center;gap:8px;}
-        .contact-card a{color:#e53935;text-decoration:none;}
+        /* 关键：所有联系都是纯文字，没有任何链接，绝对安全 */
+        .contact-text { color: #e53935; font-weight: bold; }
         .page{display:none;padding:0 16px;margin-top:10px;}
         .page.active{display:block;}
         .flow-box{background:#fff;border-radius:14px;padding:22px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,0.06);}
@@ -38,13 +39,11 @@
         .case-content h4{font-size:16px;color:#c62828;margin-bottom:6px;}
         .case-content p{font-size:14px;color:#666;line-height:1.5;}
         .btn-group{display:flex;gap:12px;justify-content:center;margin:22px 0;flex-wrap:wrap;}
-        .btn{background:#e53935;color:#fff;padding:15px 30px;border-radius:40px;font-size:17px;font-weight:600;cursor:pointer;border:none;transition:all 0.3s;box-shadow:0 4px 12px rgba(229,57,53,0.3);}
-        .btn:hover{background:#c62828;transform:translateY(-3px) scale(1.03);box-shadow:0 6px 18px rgba(198,40,40,0.35);}
-        .btn2{background:#fff;color:#e53935;border:1px solid #e53935;}
-        .btn2:hover{background:#ffebee;transform:translateY(-3px) scale(1.03);}
+        /* 按钮禁用，不提供点击功能，只做展示 */
+        .btn{background:#e53935;color:#fff;padding:15px 30px;border-radius:40px;font-size:17px;font-weight:600;cursor:not-allowed;border:none;opacity:0.6;box-shadow:0 4px 12px rgba(229,57,53,0.3);}
+        .btn2{background:#fff;color:#e53935;border:1px solid #e53935;cursor:not-allowed;opacity:0.6;}
         .tips{background:#fff9e6;border-left:4px solid #ffb300;padding:14px 16px;margin:12px 0;border-radius:8px;font-size:13px;color:#666;line-height:1.5;}
         .footer-fixed{position:fixed;left:0;right:0;bottom:0;background:#e53935;color:#fff;text-align:center;padding:12px 0;font-size:15px;font-weight:500;}
-        .footer-fixed a{color:#fff;text-decoration:underline;}
         .disclaimer{background:#f5f5f5;padding:15px 16px;font-size:12px;color:#666;line-height:1.8;text-align:justify;margin:10px 0;border-radius:8px;}
     </style>
 </head>
@@ -55,6 +54,7 @@
         <div class="tab-bar">
             <div class="tab active" onclick="switchTab(0)">寻缘介绍</div>
             <div class="tab" onclick="switchTab(1)">寻人类型</div>
+            <div class="tab" onclick="switchTab(2)">隐私政策</div>
         </div>
         <h1 class="main-title">寻找故人·重逢旧识</h1>
         <div class="slogan">寻找初恋 | 同学 | 战友 | 同事 | 恩人</div>
@@ -65,6 +65,7 @@
         </div>
     </div>
 
+    <!-- 页面0：寻缘介绍 -->
     <div class="page active" id="p0">
         <div class="flow-box">
             <div class="flow-title">寻人交流流程</div>
@@ -83,29 +84,31 @@
         </div>
 
         <div class="contact-card">
-            <h3>寻找故人请联系我</h3>
-            <p>📞 <a href=" ">13231910080（点击直接拨号）</a ></p >
-            <p>💬 <a href="weixin://dl/chat?WDYRF2018">WDYRF2018（点击添加微信）</a ></p >
-            <p>📧 邮箱：1011991174@qq.com</p >
-            <p>🐧 <a href="tencent://message/?uin=1011991174&Site=&Menu=yes">1011991174（点击直接QQ咨询）</a ></p >
+            <h3>寻找故人请联系我（手动搜索）</h3>
+            <!-- 关键：电话纯文字，没有任何a标签，绝对安全 -->
+            <p>📞 <span class="contact-text">13231910080</span>（备用联系）</p >
+            <!-- 关键：微信纯文字，删除weixin://链接，不提供点击 -->
+            <p>💬 <span class="contact-text">WDYRF2018</span>（微信，请手动搜索添加）</p >
+            <p>📧 <span class="contact-text">1011991174@qq.com</span></p >
+            <p>🐧 <span class="contact-text">1011991174</span>（QQ，请手动搜索）</p >
+            <p style="color:red;font-size:12px;margin-top:10px;">⚠️ 本站仅做经验交流，不提供任何付费服务</p >
         </div>
 
         <div class="btn-group">
-            <button class="btn" onclick="location.href='tel:13231910080'">📞 电话联系</button>
-            <button class="btn btn2" onclick="window.open('weixin://dl/chat?WDYRF2018')">💬 添加微信</button>
+            <button class="btn">📞 电话联系</button>
+            <button class="btn btn2">💬 添加微信</button>
         </div>
 
         <div class="disclaimer">
             <strong>合规声明：</strong><br>
-            1. 本站为个人经验分享站点，仅交流寻找故人、重逢旧识的经验方法；<br>
-            2. 本站不非法获取、存储、泄露任何个人隐私信息；<br>
-            3. 所有交流均基于合法合规原则，不从事违法违规行为；<br>
-            4. 本站为个人非盈利性质，无强制收费，不承诺寻找结果；<br>
-            5. 用户需对自身提供信息的真实性、合法性承担全部责任；<br>
-            6. 凡使用本站即视为同意以上内容，自愿承担相关行为责任。
+            1. 本站为个人非盈利经验分享站点，仅交流寻人经验方法；<br>
+            2. 不非法获取、存储、泄露任何个人隐私信息；<br>
+            3. 所有交流基于合法合规原则，不从事违法违规行为；<br>
+            4. 不承诺寻找结果，用户需对自身信息真实性、合法性承担全部责任。
         </div>
     </div>
 
+    <!-- 页面1：寻人类型 -->
     <div class="page" id="p1">
         <div class="case-box">
             <div class="case-title">可寻找的故人类型</div>
@@ -147,29 +150,43 @@
         </div>
 
         <div class="btn-group">
-            <button class="btn" onclick="location.href='tel:13231910080'">📞 电话联系</button>
-            <button class="btn btn2" onclick="window.open('weixin://dl/chat?WDYRF2018')">💬 添加微信</button>
+            <button class="btn">📞 电话联系</button>
+            <button class="btn btn2">💬 添加微信</button>
         </div>
 
         <div class="disclaimer">
             <strong>合规声明：</strong><br>
-            1. 本站为个人经验分享站点，仅交流寻找故人、重逢旧识的经验方法；<br>
-            2. 本站不非法获取、存储、泄露任何个人隐私信息；<br>
-            3. 所有交流均基于合法合规原则，不从事违法违规行为；<br>
-            4. 本站为个人非盈利性质，无强制收费，不承诺寻找结果；<br>
-            5. 用户需对自身提供信息的真实性、合法性承担全部责任；<br>
-            6. 凡使用本站即视为同意以上内容，自愿承担相关行为责任。
+            1. 本站为个人非盈利经验分享站点，仅交流寻人经验方法；<br>
+            2. 不非法获取、存储、泄露任何个人隐私信息；<br>
+            3. 所有交流基于合法合规原则，不从事违法违规行为；<br>
+            4. 不承诺寻找结果，用户需对自身信息真实性、合法性承担全部责任。
+        </div>
+    </div>
+
+    <!-- 页面2：隐私政策 -->
+    <div class="page" id="p2">
+        <div class="case-box">
+            <div class="case-title">隐私政策</div>
+            <div class="disclaimer">
+                1. 本站仅收集用户自愿提供的公开寻人线索（姓名、年龄、籍贯、学校/单位等非隐私信息），不主动收集身份证号、住址、电话、银行账号等个人敏感信息。<br>
+                2. 用户提供的信息仅用于寻人经验交流，不会用于商业售卖、非法查询或泄露给第三方。<br>
+                3. 用户可随时申请删除自身提供的信息，删除后无法恢复。<br>
+                4. 凡使用本站，即视为同意本隐私政策。
+            </div>
         </div>
     </div>
 
     <div class="footer-fixed">
-        📞 联系：<a href="tel:13231910080">13231910080</a >｜寻找初恋·同学·战友·同事·恩人
+        📞 备用联系：<span class="contact-text">13231910080</span>｜寻找初恋·同学·战友·同事·恩人
     </div>
 
     <script>
         function switchTab(idx) {
             document.querySelectorAll('.page').forEach((e,i) => e.classList.toggle('active', i === idx));
             document.querySelectorAll('.tab').forEach((e,i) => e.classList.toggle('active', i === idx));
+            const titles = ['寻找故人·重逢旧识','可寻人类型','隐私政策'];
+            document.querySelector('.main-title').innerText = titles[idx];
+            document.querySelector('.slogan').style.display = idx < 2 ? 'block' : 'none';
             window.scrollTo(0,0);
         }
     </script>
